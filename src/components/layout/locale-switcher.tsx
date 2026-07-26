@@ -29,7 +29,7 @@ export function LocaleSwitcher({ solid = true }: { solid?: boolean }) {
   }, []);
 
   return (
-    <div ref={containerRef} className="relative">
+      <div ref={containerRef} className="relative">
       <button
         type="button"
         aria-expanded={open}
