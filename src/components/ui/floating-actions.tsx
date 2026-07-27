@@ -1,9 +1,8 @@
 "use client";
 
 import { AnimatePresence, motion } from "motion/react";
-import { ArrowUp, MessageCircle } from "lucide-react";
+import { ArrowUp } from "lucide-react";
 import { useEffect, useState } from "react";
-import { COMPANY } from "@/lib/constants";
 import { EASE_BRAND } from "@/lib/animation-variants";
 
 export function FloatingActions() {
@@ -34,19 +33,6 @@ export function FloatingActions() {
           </motion.button>
         ) : null}
       </AnimatePresence>
-
-      <motion.a
-        href={COMPANY.whatsappHref}
-        target="_blank"
-        rel="noopener noreferrer"
-        aria-label="Chat with aluplast India on WhatsApp"
-        initial={{ opacity: 0, y: 16 }}
-        animate={{ opacity: 1, y: 0 }}
-        transition={{ duration: 0.5, ease: EASE_BRAND, delay: 1.1 }}
-        className="pointer-events-auto grid size-13 place-items-center rounded-full bg-whatsapp text-white shadow-lift transition-transform duration-300 hover:-translate-y-1"
-      >
-        <MessageCircle className="size-6" aria-hidden="true" />
-      </motion.a>
     </div>
   );
 }

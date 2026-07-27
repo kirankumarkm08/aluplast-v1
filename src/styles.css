@@ -5,8 +5,8 @@
 @custom-variant dark (&:is(.dark *));
 
 /*
- * aluplast India design system.
- * Premium architectural: warm whites, precise greys, selective brand red.
+ * Veer Windows design system.
+ * Professional blue palette: dark headings, light blue accents, cool grey backgrounds.
  * All colour values use oklch and are exposed as semantic tokens.
  */
 
@@ -45,6 +45,7 @@
   --color-ring: var(--ring);
   --color-surface: var(--surface);
   --color-surface-strong: var(--surface-strong);
+  --color-heading: var(--heading);
   --color-charcoal: var(--charcoal);
   --color-charcoal-foreground: var(--charcoal-foreground);
   --color-charcoal-muted: var(--charcoal-muted);
@@ -58,42 +59,46 @@
 :root {
   --radius: 1.5rem;
 
-  /* #FFFFFF */
-  --background: oklch(1 0 0);
-  /* #333333 */
-  --foreground: oklch(0.3211 0 0);
-  --card: oklch(1 0 0);
-  --card-foreground: oklch(0.3211 0 0);
-  --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.3211 0 0);
+  /* #083B66 */
+  --heading: oklch(0.3458 0.0905 249.85);
+  /* #F3F6F8 */
+  --background: oklch(0.9714 0.0042 236.5);
+  /* #263238 */
+  --foreground: oklch(0.3087 0.0195 229.78);
+  --card: oklch(0.9714 0.0042 236.5);
+  --card-foreground: oklch(0.3087 0.0195 229.78);
+  --popover: oklch(0.9714 0.0042 236.5);
+  --popover-foreground: oklch(0.3087 0.0195 229.78);
 
-  /* #CE1126 */
-  --primary: oklch(0.5399 0.2093 27.66);
+  /* #4FA3D1 */
+  --primary: oklch(0.6821 0.1059 235.24);
   --primary-foreground: oklch(1 0 0);
-  /* #A80D1E */
-  --primary-deep: oklch(0.4599 0.1795 27.9);
+  /* #438BB2 */
+  --primary-deep: oklch(0.607 0.0931 234.89);
 
-  /* #F6F6F4 */
-  --secondary: oklch(0.9721 0.0022 106.42);
-  --secondary-foreground: oklch(0.3211 0 0);
-  --muted: oklch(0.9721 0.0022 106.42);
-  /* #666666 */
-  --muted-foreground: oklch(0.5103 0 0);
-  /* #999999 */
-  --subtle-foreground: oklch(0.6817 0 0);
-  --accent: oklch(0.9721 0.0022 106.42);
-  --accent-foreground: oklch(0.3211 0 0);
+  /* #E0E6EA */
+  --secondary: oklch(0.9215 0.0085 236.57);
+  --secondary-foreground: oklch(0.3087 0.0195 229.78);
+  --muted: oklch(0.9215 0.0085 236.57);
+  /* #6B8090 */
+  --muted-foreground: oklch(0.5888 0.0347 241.05);
+  /* #95A8B5 */
+  --subtle-foreground: oklch(0.7211 0.0285 237.75);
+  --accent: oklch(0.9215 0.0085 236.57);
+  --accent-foreground: oklch(0.3087 0.0195 229.78);
 
   --destructive: oklch(0.5399 0.2093 27.66);
   --destructive-foreground: oklch(1 0 0);
 
-  /* #E7E7E5 */
-  --border: oklch(0.9245 0.0022 106.42);
-  --input: oklch(0.9245 0.0022 106.42);
-  --ring: oklch(0.5399 0.2093 27.66);
+  /* #C9D1D9 */
+  --border: oklch(0.8569 0.0141 247.99);
+  --input: oklch(0.8569 0.0141 247.99);
+  --ring: oklch(0.6821 0.1059 235.24);
 
-  --surface: oklch(0.9721 0.0022 106.42);
-  --surface-strong: oklch(0.9497 0.0025 106.42);
+  /* #EEF1F3 */
+  --surface: oklch(0.9564 0.0042 236.5);
+  /* #E9ECEE */
+  --surface-strong: oklch(0.9414 0.0042 236.5);
 
   /* #292929 */
   --charcoal: oklch(0.2686 0 0);
@@ -135,6 +140,7 @@
     font-weight: 600;
     letter-spacing: -0.03em;
     text-wrap: balance;
+    color: var(--color-heading);
   }
 
   :focus-visible {

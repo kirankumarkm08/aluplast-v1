@@ -47,8 +47,6 @@ export const mainNavigation: readonly NavItem[] = [
     ],
   },
   { label: "Business Clients", href: "#business" },
-  { label: "Company", href: "#contact" },
-  { label: "Careers", href: "#footer-company" },
   { label: "Contact", href: "#consultation" },
   { label: "Virtual Showroom", href: "#projects" },
 ];
