@@ -176,7 +176,7 @@ export function SlidingDoorSection() {
           />
         </div>
 
-        <Reveal className="w-full overflow-hidden bg-background shadow-soft">
+        <Reveal className="relative w-full overflow-hidden bg-background shadow-soft">
           <div className="aspect-[4/3] w-full sm:aspect-[16/9]">
             <Canvas
               camera={{ position: [3.5, 1.5, 4], fov: 40 }}
@@ -186,106 +186,106 @@ export function SlidingDoorSection() {
               <Scene doorOpen={doorOpen} finish={finish} glassType={glassType} />
             </Canvas>
           </div>
-        </Reveal>
 
-        <div className="page-shell mt-10 sm:mt-14">
-          <div className="flex flex-col gap-8 sm:flex-row sm:items-end sm:justify-between">
-            <div className="flex flex-wrap items-end gap-4 sm:gap-6">
-              <Reveal delay={0.1}>
-                <button
-                  type="button"
-                  onClick={() => setDoorOpen((prev) => !prev)}
-                  className={cn(
-                    "flex min-h-14 items-center justify-center gap-3 rounded-2xl border-2 px-8 text-lg font-semibold transition-all duration-300",
-                    doorOpen
-                      ? "border-primary/30 bg-primary/5 text-primary"
-                      : "border-border bg-background text-foreground hover:border-foreground/30",
-                  )}
-                >
-                  <span
-                    className={cn(
-                      "inline-block size-3 rounded-full transition-colors duration-500",
-                      doorOpen ? "bg-primary" : "bg-muted-foreground",
-                    )}
-                  />
-                  {doorOpen ? "Close doors" : "Open doors"}
-                </button>
-              </Reveal>
-
-              <fieldset>
-                <legend className="type-eyebrow text-muted-foreground">Frame finish</legend>
-                <div className="mt-3 flex flex-wrap gap-2">
-                  {FINISHES.map((option) => {
-                    const selected = finish === option.id;
-                    return (
-                      <button
-                        key={option.id}
-                        type="button"
-                        aria-pressed={selected}
-                        onClick={() => setFinish(option.id)}
+          <div className="pointer-events-none absolute inset-0 flex items-end">
+            <div className="pointer-events-auto w-full bg-gradient-to-t from-black/60 via-black/20 to-transparent pb-4 pt-12 sm:pb-6 sm:pt-20">
+              <div className="page-shell">
+                <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
+                  <div className="flex flex-wrap items-center gap-3 sm:gap-4">
+                    <button
+                      type="button"
+                      onClick={() => setDoorOpen((prev) => !prev)}
+                      className={cn(
+                        "flex min-h-11 items-center justify-center gap-2 rounded-full border-2 px-5 text-sm font-semibold transition-all duration-300",
+                        doorOpen
+                          ? "border-white/40 bg-white/15 text-white"
+                          : "border-white/30 bg-white/10 text-white hover:bg-white/20",
+                      )}
+                    >
+                      <span
                         className={cn(
-                          "flex min-h-11 items-center gap-2 rounded-full px-4 text-[0.875rem] font-medium transition-colors",
-                          selected
-                            ? "bg-foreground text-background"
-                            : "border border-border bg-background text-muted-foreground hover:text-foreground",
+                          "inline-block size-2.5 rounded-full transition-colors duration-500",
+                          doorOpen ? "bg-green-400" : "bg-white/60",
                         )}
-                      >
-                        <span
-                          aria-hidden="true"
-                          className="size-4 rounded-full border border-black/10"
-                          style={{ backgroundColor: option.color }}
-                        />
-                        {option.label}
-                      </button>
-                    );
-                  })}
-                </div>
-              </fieldset>
+                      />
+                      {doorOpen ? "Close" : "Open"}
+                    </button>
 
-              <fieldset>
-                <legend className="type-eyebrow text-muted-foreground">Glass type</legend>
-                <div className="mt-3 flex flex-wrap gap-2">
-                  {GLASS_TYPES.map((option) => {
-                    const selected = glassType === option.id;
-                    return (
-                      <button
-                        key={option.id}
-                        type="button"
-                        aria-pressed={selected}
-                        onClick={() => setGlassType(option.id)}
-                        className={cn(
-                          "flex min-h-11 items-center gap-2 rounded-full px-4 text-[0.875rem] font-medium transition-colors",
-                          selected
-                            ? "bg-foreground text-background"
-                            : "border border-border bg-background text-muted-foreground hover:text-foreground",
-                        )}
-                      >
-                        <span
-                          aria-hidden="true"
-                          className="size-4 rounded border border-black/10"
-                          style={{
-                            backgroundColor: option.color,
-                            opacity: option.opacity + 0.2,
-                          }}
-                        />
-                        {option.label}
-                      </button>
-                    );
-                  })}
+                    <fieldset>
+                      <legend className="sr-only">Frame finish</legend>
+                      <div className="flex flex-wrap gap-1.5">
+                        {FINISHES.map((option) => {
+                          const selected = finish === option.id;
+                          return (
+                            <button
+                              key={option.id}
+                              type="button"
+                              aria-pressed={selected}
+                              onClick={() => setFinish(option.id)}
+                              className={cn(
+                                "flex min-h-9 items-center gap-1.5 rounded-full px-3 text-[0.8rem] font-medium transition-colors",
+                                selected
+                                  ? "bg-white text-black"
+                                  : "bg-white/15 text-white/90 hover:bg-white/25",
+                              )}
+                            >
+                              <span
+                                aria-hidden="true"
+                                className="size-3 rounded-full border border-white/20"
+                                style={{ backgroundColor: option.color }}
+                              />
+                              {option.label}
+                            </button>
+                          );
+                        })}
+                      </div>
+                    </fieldset>
+
+                    <fieldset>
+                      <legend className="sr-only">Glass type</legend>
+                      <div className="flex flex-wrap gap-1.5">
+                        {GLASS_TYPES.map((option) => {
+                          const selected = glassType === option.id;
+                          return (
+                            <button
+                              key={option.id}
+                              type="button"
+                              aria-pressed={selected}
+                              onClick={() => setGlassType(option.id)}
+                              className={cn(
+                                "flex min-h-9 items-center gap-1.5 rounded-full px-3 text-[0.8rem] font-medium transition-colors",
+                                selected
+                                  ? "bg-white text-black"
+                                  : "bg-white/15 text-white/90 hover:bg-white/25",
+                              )}
+                            >
+                              <span
+                                aria-hidden="true"
+                                className="size-3 rounded border border-white/20"
+                                style={{
+                                  backgroundColor: option.color,
+                                  opacity: option.opacity + 0.2,
+                                }}
+                              />
+                              {option.label}
+                            </button>
+                          );
+                        })}
+                      </div>
+                    </fieldset>
+                  </div>
+
+                  <Cta asChild variant="onDark" size="sm">
+                    <a href="#consultation">
+                      Enquire
+                      <ArrowRight className="size-3.5" aria-hidden="true" />
+                    </a>
+                  </Cta>
                 </div>
-              </fieldset>
+              </div>
             </div>
-
-            <Reveal delay={0.2}>
-              <Cta asChild>
-                <a href="#consultation">
-                  Enquire about this door
-                  <ArrowRight className="size-4" aria-hidden="true" />
-                </a>
-              </Cta>
-            </Reveal>
           </div>
-        </div>
+        </Reveal>
       </div>
     </section>
   );
