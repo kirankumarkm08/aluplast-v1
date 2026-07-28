@@ -11,15 +11,16 @@ import { LightFeatureSection } from "@/components/sections/light-feature-section
 import { PerformanceSection } from "@/components/sections/performance-section";
 import { ChoiceSection } from "@/components/sections/choice-section";
 import { ConfiguratorPreview } from "@/components/sections/configurator-preview";
+import { SlidingDoorSection } from "@/components/sections/sliding-door-section";
 import { ProductRange } from "@/components/sections/product-range";
 import { ProjectGallery } from "@/components/sections/project-gallery";
 import { BusinessCta } from "@/components/sections/business-cta";
 import { ConsultationForm } from "@/components/sections/consultation-form";
 import { ContactStrip } from "@/components/sections/contact-strip";
 
-const TITLE = "uPVC Casement Windows in India | aluplast IDEAL Systems";
+const TITLE = "uPVC Casement Windows in India | Veer Windows IDEAL Systems";
 const DESCRIPTION =
-  "Premium uPVC casement windows from aluplast India: IDEAL 2000 and IDEAL 4000 systems engineered for thermal comfort, weather protection and quiet interiors.";
+  "Premium uPVC casement windows from Veer Windows: IDEAL 2000 and IDEAL 4000 systems engineered for thermal comfort, weather protection and quiet interiors.";
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -60,6 +61,7 @@ export default function HomePage() {
         <PerformanceSection />
         <ChoiceSection />
         <ConfiguratorPreview />
+        <SlidingDoorSection />
         <ProductRange />
         <ProjectGallery />
         <BusinessCta />

@@ -78,7 +78,7 @@ export const footerColumns = [
     id: "footer-company",
     title: "Company",
     links: [
-      { label: "About aluplast", href: "#introduction" },
+      { label: "About Veer Windows", href: "#introduction" },
       { label: "Careers", href: "#consultation" },
       { label: "Contact", href: "#contact" },
       { label: "Sustainability", href: "#choice" },

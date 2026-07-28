@@ -1,7 +1,7 @@
 "use client";
 
 import { motion, useReducedMotion, type Variants } from "motion/react";
-import type { ElementType, ReactNode } from "react";
+import type { ComponentType, ElementType, ReactNode } from "react";
 import { fadeUp, staggerParent, viewportOnce } from "@/lib/animation-variants";
 import { cn } from "@/lib/utils";
 
@@ -25,7 +25,7 @@ export function Reveal({
   const MotionTag = motion[as as keyof typeof motion] as typeof motion.div;
 
   if (reduced) {
-    const Tag = as;
+    const Tag = as as ComponentType<{ className?: string; children: ReactNode }>;
     return <Tag className={className}>{children}</Tag>;
   }
 
@@ -56,7 +56,7 @@ export function RevealGroup({ children, className, as = "div", stagger = 0.09 }:
   const MotionTag = motion[as as keyof typeof motion] as typeof motion.div;
 
   if (reduced) {
-    const Tag = as;
+    const Tag = as as ComponentType<{ className?: string; children: ReactNode }>;
     return <Tag className={className}>{children}</Tag>;
   }
 
@@ -90,7 +90,7 @@ export function RevealItem({
   const MotionTag = motion[as as keyof typeof motion] as typeof motion.div;
 
   if (reduced) {
-    const Tag = as;
+    const Tag = as as ComponentType<{ className?: string; children: ReactNode }>;
     return <Tag className={className}>{children}</Tag>;
   }
 

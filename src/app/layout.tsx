@@ -3,19 +3,19 @@ import type { ReactNode } from "react";
 import "../styles.css";
 
 export const metadata: Metadata = {
-  title: "aluplast India — uPVC Window Systems",
+  title: "Veer Windows — uPVC Window Systems",
   description:
-    "aluplast India engineers premium uPVC window and door systems for Indian homes and commercial projects.",
-  authors: [{ name: "aluplast India Pvt. Ltd." }],
+    "Veer Windows engineers premium uPVC window and door systems for Indian homes and commercial projects.",
+  authors: [{ name: "Veer Windows" }],
   openGraph: {
-    siteName: "aluplast India",
+    siteName: "Veer Windows",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
   },
   icons: {
-    icon: "/favicon.svg",
+    icon: "/veer-windows-logo.png",
   },
 };
 

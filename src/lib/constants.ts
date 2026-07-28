@@ -1,12 +1,15 @@
 export const COMPANY = {
-  name: "aluplast India Pvt. Ltd.",
-  shortName: "aluplast",
-  addressLines: ["Plot No. 730-A, GIDC Savli,", "Vadodara – 391775,", "Gujarat, India"],
-  tollFree: "1800 203 4777",
-  tollFreeHref: "tel:18002034777",
+  name: "Veer Windows",
+  shortName: "Veer Windows",
+  addressLines: [
+    "Sy No.05, Shed No-8, 2nd Cross Gangondanahalli,",
+    "Post, Lakshmipura, Bengaluru, Karnataka 562162",
+  ],
+  tollFree: "081509 95171",
+  tollFreeHref: "tel:08150995171",
   email: "info.in@aluplast.net",
   emailHref: "mailto:info.in@aluplast.net",
-  whatsappHref: "https://wa.me/918002034777",
+  whatsappHref: "https://wa.me/918150995171",
 } as const;
 
 export const HERO_SPECS = [

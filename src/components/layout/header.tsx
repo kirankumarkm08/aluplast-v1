@@ -238,7 +238,7 @@ export function Header() {
               role="search"
             >
               <label htmlFor="site-search" className="sr-only">
-                Search aluplast India
+                Search Veer Windows
               </label>
               <input
                 id="site-search"

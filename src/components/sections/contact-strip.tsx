@@ -8,7 +8,7 @@ export function ContactStrip() {
       <div className="page-shell pb-20 sm:pb-28">
         <Reveal className="grid gap-8 rounded-3xl bg-surface p-7 sm:p-10 lg:grid-cols-3 lg:gap-12">
           <h2 id="contact-heading" className="sr-only">
-            Contact aluplast India
+            Contact Veer Windows
           </h2>
 
           <div className="flex items-start gap-4">

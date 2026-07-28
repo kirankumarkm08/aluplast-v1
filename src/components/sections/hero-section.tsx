@@ -62,7 +62,7 @@ export function HeroSection() {
               className="max-w-[46ch] text-base leading-relaxed text-white/85 sm:text-lg"
             >
               Bring more daylight, comfort, security and energy efficiency into every room with
-              precision-engineered aluplast casement window systems.
+              precision-engineered Veer Windows casement window systems.
             </motion.p>
             <motion.div variants={heroItem} className="flex flex-wrap items-center gap-3">
               <Cta asChild size="lg">

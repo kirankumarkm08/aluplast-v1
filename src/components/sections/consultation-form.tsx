@@ -263,8 +263,8 @@ export function ConsultationForm() {
                       className="mt-0.5 size-5 shrink-0 rounded-sm border border-border accent-primary"
                     />
                     <span>
-                      I agree to be contacted by aluplast India about my enquiry, and I have read
-                      the privacy policy.
+                      I agree to be contacted by Veer Windows about my enquiry, and I have read the
+                      privacy policy.
                     </span>
                   </label>
                   {errors.consent ? (
