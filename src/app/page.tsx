@@ -5,6 +5,7 @@ import { Footer } from "@/components/layout/footer";
 import { FloatingActions } from "@/components/ui/floating-actions";
 import { HeroSection } from "@/components/sections/hero-section";
 import { IntroductionSection } from "@/components/sections/introduction-section";
+import { ProcessSection } from "@/components/sections/process-section";
 import { WindowExperience } from "@/components/sections/window-experience";
 import { BenefitsSection } from "@/components/sections/benefits-section";
 import { LightFeatureSection } from "@/components/sections/light-feature-section";
@@ -55,6 +56,7 @@ export default function HomePage() {
       <main id="main">
         <HeroSection />
         <IntroductionSection />
+        <ProcessSection />
         <WindowExperience />
         <BenefitsSection />
         <LightFeatureSection />
